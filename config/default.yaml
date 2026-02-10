@@ -1,0 +1,33 @@
+# Apache Druid Visual Data Exploration - Default Configuration
+
+# Druid connection settings
+druid:
+  broker_url: "http://localhost:8888"
+  # Optional authentication
+  username: null
+  password: null
+  # Request timeout in seconds
+  timeout: 30
+
+# Query defaults
+query:
+  # Maximum rows returned per query
+  max_rows: 10000
+  # Default timezone for time-based operations
+  timezone: "UTC"
+  # Default time bucket granularity (ISO 8601 duration)
+  time_bucket: "PT1H"
+
+# Visualization defaults
+visualization:
+  # Default module type: time_chart, bar_chart, pie_chart, grouping_table, record_table, multi_axis_chart
+  default_module: "grouping_table"
+  # Default layout: single, two_by_two, two_rows, three_rows
+  default_layout: "single"
+
+# Output settings
+output:
+  # Output format: table, csv, json
+  format: "table"
+  # Maximum column width for table output
+  max_col_width: 40
